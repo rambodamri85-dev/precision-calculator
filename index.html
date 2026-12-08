@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="ماشین‌حساب ساده و دقیق">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="محاسبه‌گر">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>محاسبه‌گر</title>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="eyebrow">ابزار محاسبه</div>
+      <h1>محاسبه‌گر</h1>
+      <p class="subtitle">ساده، سریع و دقیق</p>
+    </header>
+
+    <section class="calculator" aria-label="محاسبه مقدار نهایی">
+      <label for="number-input">عدد موردنظر</label>
+      <div class="input-wrap">
+        <input id="number-input" type="text" inputmode="decimal"
+          autocomplete="off" autocapitalize="off" spellcheck="false"
+          placeholder="مثلاً ۱۱۵" aria-describedby="input-help">
+        <button class="clear-button" id="clear-button" type="button" aria-label="پاک کردن ورودی" title="پاک کردن">×</button>
+      </div>
+      <p class="hint" id="input-help">عدد را وارد کنید؛ نتیجه بلافاصله محاسبه می‌شود.</p>
+
+      <div class="result-panel" aria-live="polite" aria-atomic="true">
+        <div class="result-label">نتیجه نهایی</div>
+        <output id="result" class="result" for="number-input">—</output>
+        <div id="status" class="status">منتظر ورود عدد</div>
+      </div>
+
+      <button id="copy-button" class="copy-button" type="button" disabled>
+        <span class="copy-icon" aria-hidden="true">▢</span>
+        <span id="copy-label">کپی نتیجه</span>
+      </button>
+    </section>
+
+    <footer class="footer">
+      <p class="formula">فرمول محاسبه: (عدد ÷ ۱٫۱۵) × ۰٫۹</p>
+      <p class="precision">ابتدا ۱۵٪ افزایش مبنا حذف می‌شود، سپس ۱۰٪ از مقدار حاصل کسر می‌شود.</p>
+    </footer>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
